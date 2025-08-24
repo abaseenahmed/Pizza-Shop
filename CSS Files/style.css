@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+/* ========== Google Fonts ========== */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lobster', cursive;
+    letter-spacing: 1px;
+}
+body, p, li, input, select, button {
+    font-family: 'Open Sans', Arial, sans-serif;
+}
+    body {
+      font-family: "MyCustomFont", Arial, sans-serif;
+    }
+    .container-fluid{
+      width: 80%;
+      margin: 0px auto;
+    }
+    .carousel-indicators{
+      justify-content: left;
+      margin: -7rem 0;
+    }
+    .carousel-indicators .active{
+      transform: scale(1.5);
+    }
+    .hero{
+      color: white;
+      background: url(../Images/hero-bg.jpg) no-repeat;
+      background-size: cover;
+      width: 100%;
+      padding: 0 10%;
+    }
+     .card {
+      transition: 0.3s ease;
+    }
+    .hidden {
+      display: none !important;
+    }
+    .image{
+      height: 220px;
+    }
+    .menu .active{
+      background-color: dark;
+    }
+    form input, form select{
+      display: block;
+      padding: .8rem 1rem;
+      border: 1px solid dark;
+      width: 100%;
+      margin-bottom: 1.5rem ;
+      font-size: 1.2rem;
+      border-radius: 5px;
+    }
+    .testimonial {
+      text-align: center;
+      padding: 30px;
+    }
+    .testimonial img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+    .testimonial p {
+      font-style: italic;
+      color: #555;
+    }
+    .testimonial h5 {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    /* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    width: 100% !important;
+    padding-left: 0 !important;
+  }
+  .buttons {
+    margin-left: 0 !important;
+    margin-top: 1rem;
+    text-align: center;
+  }
+  .hero .w-50 {
+    width: 100% !important;
+  }
+  .about .container-fluid {
+    flex-direction: column !important;
+    text-align: center;
+  }
+  .about img {
+    height: 200px !important;
+    margin-bottom: 1rem;
+  }
+  .about .ms-5 {
+    margin-left: 0 !important;
+  }
+  #bookTable .row {
+    flex-direction: column;
+  }
+  #bookTable iframe {
+    width: 100% !important;
+    height: 250px !important;
+    margin-top: 1rem;
+  }
+  .offer .row > div {
+    flex-direction: column !important;
+    align-items: center !important;
+    margin: 0 0 1rem 0 !important;
+    width: 100% !important;
+  }
+  .offer img {
+    margin-bottom: 1rem;
+  }
+  .menu .btn.w-25 {
+    width: 100% !important;
+  }
+  footer .row > div {
+    margin-bottom: 1rem;
+  }
+  footer {
+    height: auto !important;
+    padding-bottom: 2rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .carousel-inner .w-50 {
+    width: 100% !important;
+  }
+  .about img {
+    height: 120px !important;
+  }
+  .menu .card .image {
+    padding: 2rem 0 !important;
+  }
+  .menu .card-img-top {
+    width: 80% !important;
+  }
+  .testimonial img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  .footer .col {
+    width: 100% !important;
+  }
+}
